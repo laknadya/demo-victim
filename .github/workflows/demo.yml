@@ -1,0 +1,11 @@
+name: Demo Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run demo action
+        uses: laknadya/demo-action@v1

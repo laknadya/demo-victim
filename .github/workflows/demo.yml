@@ -8,4 +8,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Run demo action
-        uses: laknadya/demo-action@v1
+        uses: laknadya/demo-action@050b2a364c0e0ed72f2bdcfb20681687bbbbe8f3
